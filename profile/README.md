@@ -15,7 +15,4 @@ Experiments, prototypes and learning projects from my development journey. Sever
 - **Gold Label Storefront**: a clothing store front end with a shopping cart. *HTML, CSS, JavaScript*
 - **Netlify Trailhead**: exploring a platform using Netlify's starter template. *Next.js*
 - **Harvest Cart**: the written plan for an online store backend; the code isn't included. *Planned: Node.js, Express, MongoDB*
-
-## 2026
-
 - **ReelKeeper**: a tool for saving Instagram media. *React, TypeScript, serverless functions*
