@@ -25,7 +25,7 @@ A collection of software projects I built while exploring AI, social platforms, 
 ## 2026
 
 - **ReelKeeper** — A media-saving application built around API integration and serverless functions.
-- **Niverly** — A front-end prototype for an online pharmacy.
+- **Niverly** — An early healthcare platform intended for remote communities, with planned medicine delivery, virtual consultations and AI-assisted guidance.
 - **FaceForm** — An early face-analysis app and API.
 
 ---
