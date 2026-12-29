@@ -19,10 +19,15 @@ A collection of software projects I built while exploring AI, social platforms, 
 - **CartNest** — An e-commerce store I built to understand online retail, product discovery and the shopping experience.
 - **NextStart** — A Next.js-based exploration of web development and deployment.
 - **HarvestCart** — A technical architecture design for an online shopping platform.
+- **OmniFetch** — A multi-platform media downloader interface.
+- **Haven** — A booking site prototype for a resort.
+- **VoiceWarden** — A security assistant with voice interaction.
 
 ## 2026
 
 - **ReelKeeper** — A media-saving application built around API integration and serverless functions.
+- **Niverly** — A front-end prototype for an online pharmacy.
+- **FaceForm** — An early face-analysis app and API.
 
 ---
 
