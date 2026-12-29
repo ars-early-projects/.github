@@ -20,7 +20,6 @@ A collection of software projects I built while exploring AI, social platforms, 
 - **NextStart** — A Next.js-based exploration of web development and deployment.
 - **HarvestCart** — A technical architecture design for an online shopping platform.
 - **OmniFetch** — A multi-platform media downloader interface.
-- **Haven** — A booking site prototype for a resort.
 - **VoiceWarden** — A security assistant with voice interaction.
 
 ## 2026
