@@ -8,7 +8,7 @@ A collection of software projects I built while exploring AI, social platforms, 
 
 ## 2024
 
-- **Sharthak.ai** — An AI assistant designed for everyday well-being, conversational support, voice interactions and daily assistance.
+- **Sharthak.ai** — An early AI chat assistant for conversational support.
 
 ## 2025
 
